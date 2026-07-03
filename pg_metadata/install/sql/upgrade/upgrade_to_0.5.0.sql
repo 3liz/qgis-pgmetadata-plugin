@@ -89,8 +89,8 @@ name "dcat:dataset",
             FROM pgmetadata.contact AS c
             JOIN pgmetadata.dataset_contact AS dc
                 ON dc.contact_role = 'OW'
-                AND dc.fk_id_dataset = d.id
-                AND dc.fk_id_contact = c.id
+                AND dc.fk_uid_dataset = d.id
+                AND dc.fk_uid_contact = c.id
         ),
 
         -- Publisher
@@ -118,8 +118,8 @@ name "dcat:dataset",
             FROM pgmetadata.contact AS c
             JOIN pgmetadata.dataset_contact AS dc
                 ON dc.contact_role = 'DI'
-                AND dc.fk_id_dataset = d.id
-                AND dc.fk_id_contact = c.id
+                AND dc.fk_uid_dataset = d.id
+                AND dc.fk_uid_contact = c.id
         )
         ,
 
@@ -148,7 +148,7 @@ name "dcat:dataset",
 
             )
             FROM pgmetadata.link AS l
-            WHERE l.fk_id_dataset = d.id
+            WHERE l.fk_uid_dataset = d.id
         ),
 
         -- keywords

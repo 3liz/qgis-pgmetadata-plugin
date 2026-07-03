@@ -134,14 +134,14 @@
     </individual-layer-settings>
   </snapping-settings>
   <relations>
-    <relation id="dataset_contact_ff2bb406_5b18_4ab7_9fc0_3a25c3aa9675_fk_id_contact_contact_640d326a_25a7_4b9c_8878_42d1201a8198_id" name="dataset_contact_fk_id_contact_fkey" referencedLayer="contact_640d326a_25a7_4b9c_8878_42d1201a8198" referencingLayer="dataset_contact_ff2bb406_5b18_4ab7_9fc0_3a25c3aa9675" strength="Association">
-      <fieldRef referencedField="id" referencingField="fk_id_contact"></fieldRef>
+    <relation id="dataset_contact_ff2bb406_5b18_4ab7_9fc0_3a25c3aa9675_fk_uid_contact_contact_640d326a_25a7_4b9c_8878_42d1201a8198_id" name="dataset_contact_fk_uid_contact_fkey" referencedLayer="contact_640d326a_25a7_4b9c_8878_42d1201a8198" referencingLayer="dataset_contact_ff2bb406_5b18_4ab7_9fc0_3a25c3aa9675" strength="Association">
+      <fieldRef referencedField="id" referencingField="fk_uid_contact"></fieldRef>
     </relation>
-    <relation id="dataset_contact_ff2bb406_5b18_4ab7_9fc0_3a25c3aa9675_fk_id_dataset_dataset_00c9da4d_d717_48cc_a848_0d4544b019fd_id" name="dataset_contact_fk_id_dataset_fkey" referencedLayer="dataset_00c9da4d_d717_48cc_a848_0d4544b019fd" referencingLayer="dataset_contact_ff2bb406_5b18_4ab7_9fc0_3a25c3aa9675" strength="Association">
-      <fieldRef referencedField="id" referencingField="fk_id_dataset"></fieldRef>
+    <relation id="dataset_contact_ff2bb406_5b18_4ab7_9fc0_3a25c3aa9675_fk_uid_dataset_dataset_00c9da4d_d717_48cc_a848_0d4544b019fd_id" name="dataset_contact_fk_uid_dataset_fkey" referencedLayer="dataset_00c9da4d_d717_48cc_a848_0d4544b019fd" referencingLayer="dataset_contact_ff2bb406_5b18_4ab7_9fc0_3a25c3aa9675" strength="Association">
+      <fieldRef referencedField="id" referencingField="fk_uid_dataset"></fieldRef>
     </relation>
-    <relation id="link_6157b282_9882_44f3_b6a1_c133f5595d2a_fk_id_dataset_dataset_00c9da4d_d717_48cc_a848_0d4544b019fd_id" name="link_fk_id_dataset_fkey" referencedLayer="dataset_00c9da4d_d717_48cc_a848_0d4544b019fd" referencingLayer="link_6157b282_9882_44f3_b6a1_c133f5595d2a" strength="Association">
-      <fieldRef referencedField="id" referencingField="fk_id_dataset"></fieldRef>
+    <relation id="link_6157b282_9882_44f3_b6a1_c133f5595d2a_fk_uid_dataset_dataset_00c9da4d_d717_48cc_a848_0d4544b019fd_id" name="link_fk_uid_dataset_fkey" referencedLayer="dataset_00c9da4d_d717_48cc_a848_0d4544b019fd" referencingLayer="link_6157b282_9882_44f3_b6a1_c133f5595d2a" strength="Association">
+      <fieldRef referencedField="id" referencingField="fk_uid_dataset"></fieldRef>
     </relation>
   </relations>
   <polymorphicRelations></polymorphicRelations>
@@ -719,7 +719,7 @@ def my_form_open(dialog, layer, feature):
       <reuseLastValue></reuseLastValue>
       <dataDefinedFieldProperties></dataDefinedFieldProperties>
       <widgets>
-        <widget name="dataset_contact_ff2bb406_5b18_4ab7_9fc0_3a25c3aa9675_fk_id_contact_contact_640d326a_25a7_4b9c_8878_42d1201a8198_id">
+        <widget name="dataset_contact_ff2bb406_5b18_4ab7_9fc0_3a25c3aa9675_fk_uid_contact_contact_640d326a_25a7_4b9c_8878_42d1201a8198_id">
           <config type="Map">
             <Option name="nm-rel" type="QString" value=""></Option>
           </config>
@@ -1864,7 +1864,7 @@ def my_form_open(dialog, layer, feature):
           <labelStyle labelColor="0,0,0,255" overrideLabelColor="0" overrideLabelFont="0">
             <labelFont bold="0" description="Sans Serif,9,-1,5,50,0,0,0,0,0" italic="0" strikethrough="0" style="" underline="0"></labelFont>
           </labelStyle>
-          <attributeEditorRelation forceSuppressFormPopup="0" label="" name="dataset_contact_ff2bb406_5b18_4ab7_9fc0_3a25c3aa9675_fk_id_dataset_dataset_00c9da4d_d717_48cc_a848_0d4544b019fd_id" nmRelationId="" relation="dataset_contact_ff2bb406_5b18_4ab7_9fc0_3a25c3aa9675_fk_id_dataset_dataset_00c9da4d_d717_48cc_a848_0d4544b019fd_id" relationWidgetTypeId="" showLabel="1">
+          <attributeEditorRelation forceSuppressFormPopup="0" label="" name="dataset_contact_ff2bb406_5b18_4ab7_9fc0_3a25c3aa9675_fk_uid_dataset_dataset_00c9da4d_d717_48cc_a848_0d4544b019fd_id" nmRelationId="" relation="dataset_contact_ff2bb406_5b18_4ab7_9fc0_3a25c3aa9675_fk_uid_dataset_dataset_00c9da4d_d717_48cc_a848_0d4544b019fd_id" relationWidgetTypeId="" showLabel="1">
             <labelStyle labelColor="0,0,0,255" overrideLabelColor="0" overrideLabelFont="0">
               <labelFont bold="0" description="Sans Serif,9,-1,5,50,0,0,0,0,0" italic="0" strikethrough="0" style="" underline="0"></labelFont>
             </labelStyle>
@@ -1877,7 +1877,7 @@ def my_form_open(dialog, layer, feature):
           <labelStyle labelColor="0,0,0,255" overrideLabelColor="0" overrideLabelFont="0">
             <labelFont bold="0" description="Sans Serif,9,-1,5,50,0,0,0,0,0" italic="0" strikethrough="0" style="" underline="0"></labelFont>
           </labelStyle>
-          <attributeEditorRelation forceSuppressFormPopup="0" label="" name="link_6157b282_9882_44f3_b6a1_c133f5595d2a_fk_id_dataset_dataset_00c9da4d_d717_48cc_a848_0d4544b019fd_id" nmRelationId="" relation="link_6157b282_9882_44f3_b6a1_c133f5595d2a_fk_id_dataset_dataset_00c9da4d_d717_48cc_a848_0d4544b019fd_id" relationWidgetTypeId="" showLabel="1">
+          <attributeEditorRelation forceSuppressFormPopup="0" label="" name="link_6157b282_9882_44f3_b6a1_c133f5595d2a_fk_uid_dataset_dataset_00c9da4d_d717_48cc_a848_0d4544b019fd_id" nmRelationId="" relation="link_6157b282_9882_44f3_b6a1_c133f5595d2a_fk_uid_dataset_dataset_00c9da4d_d717_48cc_a848_0d4544b019fd_id" relationWidgetTypeId="" showLabel="1">
             <labelStyle labelColor="0,0,0,255" overrideLabelColor="0" overrideLabelFont="0">
               <labelFont bold="0" description="Sans Serif,9,-1,5,50,0,0,0,0,0" italic="0" strikethrough="0" style="" underline="0"></labelFont>
             </labelStyle>
@@ -1946,12 +1946,12 @@ def my_form_open(dialog, layer, feature):
       <reuseLastValue></reuseLastValue>
       <dataDefinedFieldProperties></dataDefinedFieldProperties>
       <widgets>
-        <widget name="dataset_contact_ff2bb406_5b18_4ab7_9fc0_3a25c3aa9675_fk_id_dataset_dataset_00c9da4d_d717_48cc_a848_0d4544b019fd_id">
+        <widget name="dataset_contact_ff2bb406_5b18_4ab7_9fc0_3a25c3aa9675_fk_uid_dataset_dataset_00c9da4d_d717_48cc_a848_0d4544b019fd_id">
           <config type="Map">
             <Option name="nm-rel" type="QString" value=""></Option>
           </config>
         </widget>
-        <widget name="link_6157b282_9882_44f3_b6a1_c133f5595d2a_fk_id_dataset_dataset_00c9da4d_d717_48cc_a848_0d4544b019fd_id">
+        <widget name="link_6157b282_9882_44f3_b6a1_c133f5595d2a_fk_uid_dataset_dataset_00c9da4d_d717_48cc_a848_0d4544b019fd_id">
           <config type="Map">
             <Option name="nm-rel" type="QString" value=""></Option>
           </config>
@@ -2190,11 +2190,11 @@ def my_form_open(dialog, layer, feature):
       </geometryOptions>
       <legend showLabelLegend="0" type="default-vector"></legend>
       <referencedLayers>
-        <relation dataSource="service='pgmetadata' sslmode=disable key='id' estimatedmetadata=true checkPrimaryKeyUnicity='1' table=&quot;pgmetadata&quot;.&quot;contact&quot;" id="dataset_contact_ff2bb406_5b18_4ab7_9fc0_3a25c3aa9675_fk_id_contact_contact_640d326a_25a7_4b9c_8878_42d1201a8198_id" layerId="contact_640d326a_25a7_4b9c_8878_42d1201a8198" layerName="Contact" name="dataset_contact_fk_id_contact_fkey" providerKey="postgres" referencedLayer="contact_640d326a_25a7_4b9c_8878_42d1201a8198" referencingLayer="dataset_contact_ff2bb406_5b18_4ab7_9fc0_3a25c3aa9675" strength="Association">
-          <fieldRef referencedField="id" referencingField="fk_id_contact"></fieldRef>
+        <relation dataSource="service='pgmetadata' sslmode=disable key='id' estimatedmetadata=true checkPrimaryKeyUnicity='1' table=&quot;pgmetadata&quot;.&quot;contact&quot;" id="dataset_contact_ff2bb406_5b18_4ab7_9fc0_3a25c3aa9675_fk_uid_contact_contact_640d326a_25a7_4b9c_8878_42d1201a8198_id" layerId="contact_640d326a_25a7_4b9c_8878_42d1201a8198" layerName="Contact" name="dataset_contact_fk_uid_contact_fkey" providerKey="postgres" referencedLayer="contact_640d326a_25a7_4b9c_8878_42d1201a8198" referencingLayer="dataset_contact_ff2bb406_5b18_4ab7_9fc0_3a25c3aa9675" strength="Association">
+          <fieldRef referencedField="id" referencingField="fk_uid_contact"></fieldRef>
         </relation>
-        <relation dataSource="service='pgmetadata' sslmode=disable key='id' estimatedmetadata=true srid=4326 type=Polygon checkPrimaryKeyUnicity='1' table=&quot;pgmetadata&quot;.&quot;dataset&quot; (geom)" id="dataset_contact_ff2bb406_5b18_4ab7_9fc0_3a25c3aa9675_fk_id_dataset_dataset_00c9da4d_d717_48cc_a848_0d4544b019fd_id" layerId="dataset_00c9da4d_d717_48cc_a848_0d4544b019fd" layerName="Dataset" name="dataset_contact_fk_id_dataset_fkey" providerKey="postgres" referencedLayer="dataset_00c9da4d_d717_48cc_a848_0d4544b019fd" referencingLayer="dataset_contact_ff2bb406_5b18_4ab7_9fc0_3a25c3aa9675" strength="Association">
-          <fieldRef referencedField="id" referencingField="fk_id_dataset"></fieldRef>
+        <relation dataSource="service='pgmetadata' sslmode=disable key='id' estimatedmetadata=true srid=4326 type=Polygon checkPrimaryKeyUnicity='1' table=&quot;pgmetadata&quot;.&quot;dataset&quot; (geom)" id="dataset_contact_ff2bb406_5b18_4ab7_9fc0_3a25c3aa9675_fk_uid_dataset_dataset_00c9da4d_d717_48cc_a848_0d4544b019fd_id" layerId="dataset_00c9da4d_d717_48cc_a848_0d4544b019fd" layerName="Dataset" name="dataset_contact_fk_uid_dataset_fkey" providerKey="postgres" referencedLayer="dataset_00c9da4d_d717_48cc_a848_0d4544b019fd" referencingLayer="dataset_contact_ff2bb406_5b18_4ab7_9fc0_3a25c3aa9675" strength="Association">
+          <fieldRef referencedField="id" referencingField="fk_uid_dataset"></fieldRef>
         </relation>
       </referencedLayers>
       <fieldConfiguration>
@@ -2208,7 +2208,7 @@ def my_form_open(dialog, layer, feature):
             </config>
           </editWidget>
         </field>
-        <field configurationFlags="None" name="fk_id_contact">
+        <field configurationFlags="None" name="fk_uid_contact">
           <editWidget type="RelationReference">
             <config>
               <Option type="Map">
@@ -2217,14 +2217,14 @@ def my_form_open(dialog, layer, feature):
                 <Option name="MapIdentification" type="bool" value="false"></Option>
                 <Option name="OrderByValue" type="bool" value="true"></Option>
                 <Option name="ReadOnly" type="bool" value="false"></Option>
-                <Option name="Relation" type="QString" value="dataset_contact_ff2bb406_5b18_4ab7_9fc0_3a25c3aa9675_fk_id_contact_contact_640d326a_25a7_4b9c_8878_42d1201a8198_id"></Option>
+                <Option name="Relation" type="QString" value="dataset_contact_ff2bb406_5b18_4ab7_9fc0_3a25c3aa9675_fk_uid_contact_contact_640d326a_25a7_4b9c_8878_42d1201a8198_id"></Option>
                 <Option name="ShowForm" type="bool" value="false"></Option>
                 <Option name="ShowOpenFormButton" type="bool" value="false"></Option>
               </Option>
             </config>
           </editWidget>
         </field>
-        <field configurationFlags="None" name="fk_id_dataset">
+        <field configurationFlags="None" name="fk_uid_dataset">
           <editWidget type="RelationReference">
             <config>
               <Option type="Map">
@@ -2233,7 +2233,7 @@ def my_form_open(dialog, layer, feature):
                 <Option name="MapIdentification" type="bool" value="false"></Option>
                 <Option name="OrderByValue" type="bool" value="true"></Option>
                 <Option name="ReadOnly" type="bool" value="false"></Option>
-                <Option name="Relation" type="QString" value="dataset_contact_ff2bb406_5b18_4ab7_9fc0_3a25c3aa9675_fk_id_dataset_dataset_00c9da4d_d717_48cc_a848_0d4544b019fd_id"></Option>
+                <Option name="Relation" type="QString" value="dataset_contact_ff2bb406_5b18_4ab7_9fc0_3a25c3aa9675_fk_uid_dataset_dataset_00c9da4d_d717_48cc_a848_0d4544b019fd_id"></Option>
                 <Option name="ShowForm" type="bool" value="false"></Option>
                 <Option name="ShowOpenFormButton" type="bool" value="false"></Option>
               </Option>
@@ -2263,26 +2263,26 @@ def my_form_open(dialog, layer, feature):
       </fieldConfiguration>
       <aliases>
         <alias field="id" index="0" name="Id"></alias>
-        <alias field="fk_id_contact" index="1" name="Contact"></alias>
-        <alias field="fk_id_dataset" index="2" name="Dataset"></alias>
+        <alias field="fk_uid_contact" index="1" name="Contact"></alias>
+        <alias field="fk_uid_dataset" index="2" name="Dataset"></alias>
         <alias field="contact_role" index="3" name="Role"></alias>
       </aliases>
       <defaults>
         <default applyOnUpdate="0" expression="" field="id"></default>
-        <default applyOnUpdate="0" expression="" field="fk_id_contact"></default>
-        <default applyOnUpdate="0" expression="" field="fk_id_dataset"></default>
+        <default applyOnUpdate="0" expression="" field="fk_uid_contact"></default>
+        <default applyOnUpdate="0" expression="" field="fk_uid_dataset"></default>
         <default applyOnUpdate="0" expression="" field="contact_role"></default>
       </defaults>
       <constraints>
         <constraint constraints="3" exp_strength="0" field="id" notnull_strength="1" unique_strength="1"></constraint>
-        <constraint constraints="1" exp_strength="0" field="fk_id_contact" notnull_strength="1" unique_strength="0"></constraint>
-        <constraint constraints="1" exp_strength="0" field="fk_id_dataset" notnull_strength="1" unique_strength="0"></constraint>
+        <constraint constraints="1" exp_strength="0" field="fk_uid_contact" notnull_strength="1" unique_strength="0"></constraint>
+        <constraint constraints="1" exp_strength="0" field="fk_uid_dataset" notnull_strength="1" unique_strength="0"></constraint>
         <constraint constraints="1" exp_strength="0" field="contact_role" notnull_strength="1" unique_strength="0"></constraint>
       </constraints>
       <constraintExpressions>
         <constraint desc="" exp="" field="id"></constraint>
-        <constraint desc="" exp="" field="fk_id_contact"></constraint>
-        <constraint desc="" exp="" field="fk_id_dataset"></constraint>
+        <constraint desc="" exp="" field="fk_uid_contact"></constraint>
+        <constraint desc="" exp="" field="fk_uid_dataset"></constraint>
         <constraint desc="" exp="" field="contact_role"></constraint>
       </constraintExpressions>
       <expressionfields></expressionfields>
@@ -2292,8 +2292,8 @@ def my_form_open(dialog, layer, feature):
       <attributetableconfig actionWidgetStyle="dropDown" sortExpression="" sortOrder="0">
         <columns>
           <column hidden="0" name="id" type="field" width="-1"></column>
-          <column hidden="0" name="fk_id_contact" type="field" width="-1"></column>
-          <column hidden="0" name="fk_id_dataset" type="field" width="-1"></column>
+          <column hidden="0" name="fk_uid_contact" type="field" width="-1"></column>
+          <column hidden="0" name="fk_uid_dataset" type="field" width="-1"></column>
           <column hidden="0" name="contact_role" type="field" width="-1"></column>
           <column hidden="1" type="actions" width="-1"></column>
         </columns>
@@ -2328,14 +2328,14 @@ def my_form_open(dialog, layer, feature):
       <editorlayout>generatedlayout</editorlayout>
       <editable>
         <field editable="1" name="contact_role"></field>
-        <field editable="1" name="fk_id_contact"></field>
-        <field editable="1" name="fk_id_dataset"></field>
+        <field editable="1" name="fk_uid_contact"></field>
+        <field editable="1" name="fk_uid_dataset"></field>
         <field editable="0" name="id"></field>
       </editable>
       <labelOnTop>
         <field labelOnTop="0" name="contact_role"></field>
-        <field labelOnTop="0" name="fk_id_contact"></field>
-        <field labelOnTop="0" name="fk_id_dataset"></field>
+        <field labelOnTop="0" name="fk_uid_contact"></field>
+        <field labelOnTop="0" name="fk_uid_dataset"></field>
         <field labelOnTop="0" name="id"></field>
       </labelOnTop>
       <reuseLastValue></reuseLastValue>
@@ -3400,8 +3400,8 @@ def my_form_open(dialog, layer, feature):
       </geometryOptions>
       <legend showLabelLegend="0" type="default-vector"></legend>
       <referencedLayers>
-        <relation dataSource="service='pgmetadata' sslmode=disable key='id' estimatedmetadata=true srid=4326 type=Polygon checkPrimaryKeyUnicity='1' table=&quot;pgmetadata&quot;.&quot;dataset&quot; (geom)" id="link_6157b282_9882_44f3_b6a1_c133f5595d2a_fk_id_dataset_dataset_00c9da4d_d717_48cc_a848_0d4544b019fd_id" layerId="dataset_00c9da4d_d717_48cc_a848_0d4544b019fd" layerName="Dataset" name="link_fk_id_dataset_fkey" providerKey="postgres" referencedLayer="dataset_00c9da4d_d717_48cc_a848_0d4544b019fd" referencingLayer="link_6157b282_9882_44f3_b6a1_c133f5595d2a" strength="Association">
-          <fieldRef referencedField="id" referencingField="fk_id_dataset"></fieldRef>
+        <relation dataSource="service='pgmetadata' sslmode=disable key='id' estimatedmetadata=true srid=4326 type=Polygon checkPrimaryKeyUnicity='1' table=&quot;pgmetadata&quot;.&quot;dataset&quot; (geom)" id="link_6157b282_9882_44f3_b6a1_c133f5595d2a_fk_uid_dataset_dataset_00c9da4d_d717_48cc_a848_0d4544b019fd_id" layerId="dataset_00c9da4d_d717_48cc_a848_0d4544b019fd" layerName="Dataset" name="link_fk_uid_dataset_fkey" providerKey="postgres" referencedLayer="dataset_00c9da4d_d717_48cc_a848_0d4544b019fd" referencingLayer="link_6157b282_9882_44f3_b6a1_c133f5595d2a" strength="Association">
+          <fieldRef referencedField="id" referencingField="fk_uid_dataset"></fieldRef>
         </relation>
       </referencedLayers>
       <fieldConfiguration>
@@ -3509,7 +3509,7 @@ def my_form_open(dialog, layer, feature):
             </config>
           </editWidget>
         </field>
-        <field configurationFlags="None" name="fk_id_dataset">
+        <field configurationFlags="None" name="fk_uid_dataset">
           <editWidget type="RelationReference">
             <config>
               <Option type="Map">
@@ -3518,7 +3518,7 @@ def my_form_open(dialog, layer, feature):
                 <Option name="MapIdentification" type="bool" value="false"></Option>
                 <Option name="OrderByValue" type="bool" value="false"></Option>
                 <Option name="ReadOnly" type="bool" value="false"></Option>
-                <Option name="Relation" type="QString" value="link_6157b282_9882_44f3_b6a1_c133f5595d2a_fk_id_dataset_dataset_00c9da4d_d717_48cc_a848_0d4544b019fd_id"></Option>
+                <Option name="Relation" type="QString" value="link_6157b282_9882_44f3_b6a1_c133f5595d2a_fk_uid_dataset_dataset_00c9da4d_d717_48cc_a848_0d4544b019fd_id"></Option>
                 <Option name="ShowForm" type="bool" value="false"></Option>
                 <Option name="ShowOpenFormButton" type="bool" value="true"></Option>
               </Option>
@@ -3535,7 +3535,7 @@ def my_form_open(dialog, layer, feature):
         <alias field="format" index="5" name="Format"></alias>
         <alias field="mime" index="6" name="Mime type"></alias>
         <alias field="size" index="7" name="Size"></alias>
-        <alias field="fk_id_dataset" index="8" name=""></alias>
+        <alias field="fk_uid_dataset" index="8" name=""></alias>
       </aliases>
       <defaults>
         <default applyOnUpdate="0" expression="" field="id"></default>
@@ -3546,7 +3546,7 @@ def my_form_open(dialog, layer, feature):
         <default applyOnUpdate="0" expression="" field="format"></default>
         <default applyOnUpdate="0" expression="" field="mime"></default>
         <default applyOnUpdate="0" expression="" field="size"></default>
-        <default applyOnUpdate="0" expression="" field="fk_id_dataset"></default>
+        <default applyOnUpdate="0" expression="" field="fk_uid_dataset"></default>
       </defaults>
       <constraints>
         <constraint constraints="3" exp_strength="0" field="id" notnull_strength="1" unique_strength="1"></constraint>
@@ -3557,7 +3557,7 @@ def my_form_open(dialog, layer, feature):
         <constraint constraints="0" exp_strength="0" field="format" notnull_strength="0" unique_strength="0"></constraint>
         <constraint constraints="0" exp_strength="0" field="mime" notnull_strength="0" unique_strength="0"></constraint>
         <constraint constraints="0" exp_strength="0" field="size" notnull_strength="0" unique_strength="0"></constraint>
-        <constraint constraints="1" exp_strength="0" field="fk_id_dataset" notnull_strength="1" unique_strength="0"></constraint>
+        <constraint constraints="1" exp_strength="0" field="fk_uid_dataset" notnull_strength="1" unique_strength="0"></constraint>
       </constraints>
       <constraintExpressions>
         <constraint desc="" exp="" field="id"></constraint>
@@ -3568,7 +3568,7 @@ def my_form_open(dialog, layer, feature):
         <constraint desc="" exp="" field="format"></constraint>
         <constraint desc="" exp="" field="mime"></constraint>
         <constraint desc="" exp="" field="size"></constraint>
-        <constraint desc="" exp="" field="fk_id_dataset"></constraint>
+        <constraint desc="" exp="" field="fk_uid_dataset"></constraint>
       </constraintExpressions>
       <expressionfields></expressionfields>
       <attributeactions>
@@ -3584,7 +3584,7 @@ def my_form_open(dialog, layer, feature):
           <column hidden="0" name="format" type="field" width="-1"></column>
           <column hidden="0" name="mime" type="field" width="-1"></column>
           <column hidden="0" name="size" type="field" width="-1"></column>
-          <column hidden="0" name="fk_id_dataset" type="field" width="-1"></column>
+          <column hidden="0" name="fk_uid_dataset" type="field" width="-1"></column>
           <column hidden="1" type="actions" width="-1"></column>
         </columns>
       </attributetableconfig>
@@ -3655,7 +3655,7 @@ def my_form_open(dialog, layer, feature):
             <labelFont bold="0" description="Sans Serif,9,-1,5,50,0,0,0,0,0" italic="0" strikethrough="0" style="" underline="0"></labelFont>
           </labelStyle>
         </attributeEditorField>
-        <attributeEditorField index="8" name="fk_id_dataset" showLabel="1">
+        <attributeEditorField index="8" name="fk_uid_dataset" showLabel="1">
           <labelStyle labelColor="0,0,0,255" overrideLabelColor="0" overrideLabelFont="0">
             <labelFont bold="0" description="Sans Serif,9,-1,5,50,0,0,0,0,0" italic="0" strikethrough="0" style="" underline="0"></labelFont>
           </labelStyle>
@@ -3663,7 +3663,7 @@ def my_form_open(dialog, layer, feature):
       </attributeEditorForm>
       <editable>
         <field editable="1" name="description"></field>
-        <field editable="1" name="fk_id_dataset"></field>
+        <field editable="1" name="fk_uid_dataset"></field>
         <field editable="1" name="format"></field>
         <field editable="0" name="id"></field>
         <field editable="1" name="mime"></field>
@@ -3674,7 +3674,7 @@ def my_form_open(dialog, layer, feature):
       </editable>
       <labelOnTop>
         <field labelOnTop="0" name="description"></field>
-        <field labelOnTop="0" name="fk_id_dataset"></field>
+        <field labelOnTop="0" name="fk_uid_dataset"></field>
         <field labelOnTop="0" name="format"></field>
         <field labelOnTop="0" name="id"></field>
         <field labelOnTop="0" name="mime"></field>

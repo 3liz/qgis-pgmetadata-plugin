@@ -113,8 +113,8 @@ CREATE VIEW pgmetadata.v_contact AS
     g.label AS contact_role,
     c.email
    FROM (((pgmetadata.dataset_contact dc
-     JOIN pgmetadata.dataset d ON ((d.id = dc.fk_id_dataset)))
-     JOIN pgmetadata.contact c ON ((dc.fk_id_contact = c.id)))
+     JOIN pgmetadata.dataset d ON ((d.id = dc.fk_uid_dataset)))
+     JOIN pgmetadata.contact c ON ((dc.fk_uid_contact = c.id)))
      JOIN pgmetadata.glossary g ON (((g.field = 'contact.contact_role'::text) AND (g.code = dc.contact_role))))
   WHERE true
   ORDER BY dc.id;
@@ -139,7 +139,7 @@ CREATE VIEW pgmetadata.v_link AS
     g2.label AS mime_label,
     l.size
    FROM (((pgmetadata.link l
-     JOIN pgmetadata.dataset d ON ((d.id = l.fk_id_dataset)))
+     JOIN pgmetadata.dataset d ON ((d.id = l.fk_uid_dataset)))
      LEFT JOIN pgmetadata.glossary g1 ON (((g1.field = 'link.type'::text) AND (g1.code = l.type))))
      LEFT JOIN pgmetadata.glossary g2 ON (((g2.field = 'link.mime'::text) AND (g2.code = l.mime))))
   WHERE true

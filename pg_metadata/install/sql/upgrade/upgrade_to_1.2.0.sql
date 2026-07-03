@@ -22,8 +22,8 @@ CREATE OR REPLACE VIEW pgmetadata.v_contact AS
     c.phone
    FROM glossary,
     ((pgmetadata.dataset_contact dc
-     JOIN pgmetadata.dataset d ON ((d.id = dc.fk_id_dataset)))
-     JOIN pgmetadata.contact c ON ((dc.fk_id_contact = c.id)))
+     JOIN pgmetadata.dataset d ON ((d.id = dc.fk_uid_dataset)))
+     JOIN pgmetadata.contact c ON ((dc.fk_uid_contact = c.id)))
   WHERE true
   ORDER BY dc.id;
 

@@ -219,12 +219,12 @@ COMMENT ON TABLE pgmetadata.dataset_contact IS 'Pivot table between dataset and 
 COMMENT ON COLUMN pgmetadata.dataset_contact.id IS 'Internal automatic integer ID';
 
 
--- dataset_contact.fk_id_contact
-COMMENT ON COLUMN pgmetadata.dataset_contact.fk_id_contact IS 'Id of the contact item';
+-- dataset_contact.fk_uid_contact
+COMMENT ON COLUMN pgmetadata.dataset_contact.fk_uid_contact IS 'Id of the contact item';
 
 
--- dataset_contact.fk_id_dataset
-COMMENT ON COLUMN pgmetadata.dataset_contact.fk_id_dataset IS 'Id of the dataset item';
+-- dataset_contact.fk_uid_dataset
+COMMENT ON COLUMN pgmetadata.dataset_contact.fk_uid_dataset IS 'Id of the dataset item';
 
 
 -- dataset_contact.contact_role
@@ -299,8 +299,8 @@ COMMENT ON COLUMN pgmetadata.link.mime IS 'Mime type';
 COMMENT ON COLUMN pgmetadata.link.size IS 'Size of the target';
 
 
--- link.fk_id_dataset
-COMMENT ON COLUMN pgmetadata.link.fk_id_dataset IS 'Id of the dataset item';
+-- link.fk_uid_dataset
+COMMENT ON COLUMN pgmetadata.link.fk_uid_dataset IS 'Id of the dataset item';
 
 
 -- qgis_plugin
