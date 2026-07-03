@@ -350,7 +350,7 @@ class PgMetadataDock(QDockWidget, DOCK_CLASS):
         uri.setTable(f'(SELECT * FROM pgmetadata.export_datasets_as_flat_table(\'{locale}\'))')
         uri.setKeyColumn('uid')
 
-        layer = QgsVectorLayer(uri.uri(), '{} - {}'.format(tr("Catalog"), connection_name), 'postgres')
+        layer = QgsVectorLayer(uri.uri(False), '{} - {}'.format(tr("Catalog"), connection_name), 'postgres')
         QgsProject.instance().addMapLayer(layer)
 
     @staticmethod

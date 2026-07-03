@@ -24,6 +24,7 @@ SET default_tablespace = '';
 -- contact
 CREATE TABLE pgmetadata.contact (
     id integer NOT NULL,
+    uid uuid DEFAULT public.uuid_generate_v4() NOT NULL,
     name text NOT NULL,
     organisation_name text NOT NULL,
     organisation_unit text,
@@ -87,8 +88,8 @@ COMMENT ON TABLE pgmetadata.dataset IS 'Main table for storing dataset about Pos
 -- dataset_contact
 CREATE TABLE pgmetadata.dataset_contact (
     id integer NOT NULL,
-    fk_id_contact integer NOT NULL,
-    fk_id_dataset integer NOT NULL,
+    fk_uid_contact uuid NOT NULL,
+    fk_uid_dataset uuid NOT NULL,
     contact_role text NOT NULL
 );
 
@@ -189,14 +190,14 @@ ALTER SEQUENCE pgmetadata.html_template_id_seq OWNED BY pgmetadata.html_template
 -- link
 CREATE TABLE pgmetadata.link (
     id integer NOT NULL,
+    fk_uid_dataset uuid DEFAULT public.uuid_generate_v4() NOT NULL,
     name text NOT NULL,
     type text NOT NULL,
     url text NOT NULL,
     description text,
     format text,
     mime text,
-    size integer,
-    fk_id_dataset integer NOT NULL
+    size integer
 );
 
 

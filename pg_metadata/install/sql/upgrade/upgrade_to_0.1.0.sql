@@ -233,9 +233,9 @@ SELECT
     g.label AS contact_role
 FROM pgmetadata.dataset_contact AS dc
 INNER JOIN pgmetadata.dataset AS d
-    ON d.id = dc.fk_id_dataset
+    ON d.id = dc.fk_uid_dataset
 INNER JOIN pgmetadata.contact AS c
-    ON dc.fk_id_contact = c.id
+    ON dc.fk_uid_contact = c.id
 INNER JOIN pgmetadata.glossary AS g
     ON g.field = 'contact.contact_role'
     AND g.code = dc.contact_role
@@ -255,7 +255,7 @@ SELECT
     l.url, l.description, l.format, l.mime, g2.label AS mime_label
 FROM pgmetadata.link AS l
 INNER JOIN pgmetadata.dataset AS d
-    ON d.id = l.fk_id_dataset
+    ON d.id = l.fk_uid_dataset
 INNER JOIN pgmetadata.glossary AS g1
     ON g1.field = 'link.type'
     AND g1.code = l.type

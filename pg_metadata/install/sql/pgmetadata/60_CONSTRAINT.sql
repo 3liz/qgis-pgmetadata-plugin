@@ -1,4 +1,5 @@
 BEGIN;
+--abort;
 --
 -- PostgreSQL database dump
 --
@@ -24,9 +25,9 @@ ALTER TABLE ONLY pgmetadata.contact
     ADD CONSTRAINT contact_pkey PRIMARY KEY (id);
 
 
--- dataset_contact dataset_contact_fk_id_contact_fk_id_dataset_contact_role_key
+-- dataset_contact dataset_contact_fk_uid_contact_fk_uid_dataset_contact_role_key
 ALTER TABLE ONLY pgmetadata.dataset_contact
-    ADD CONSTRAINT dataset_contact_fk_id_contact_fk_id_dataset_contact_role_key UNIQUE (fk_id_contact, fk_id_dataset, contact_role);
+    ADD CONSTRAINT dataset_contact_fk_uid_contact_fk_uid_dataset_contact_role_key UNIQUE (fk_uid_contact, fk_uid_dataset, contact_role);
 
 
 -- dataset_contact dataset_contact_pkey
@@ -47,6 +48,10 @@ ALTER TABLE ONLY pgmetadata.dataset
 -- dataset dataset_uid_key
 ALTER TABLE ONLY pgmetadata.dataset
     ADD CONSTRAINT dataset_uid_key UNIQUE (uid);
+
+-- dataset contact_uid_key
+ALTER TABLE ONLY pgmetadata.contact
+    ADD CONSTRAINT contact_uid_key UNIQUE (uid);
 
 
 -- glossary glossary_field_code_key
@@ -89,19 +94,19 @@ ALTER TABLE ONLY pgmetadata.theme
     ADD CONSTRAINT theme_pkey PRIMARY KEY (id);
 
 
--- dataset_contact dataset_contact_fk_id_contact_fkey
+-- dataset_contact dataset_contact_fk_uid_contact_fkey
 ALTER TABLE ONLY pgmetadata.dataset_contact
-    ADD CONSTRAINT dataset_contact_fk_id_contact_fkey FOREIGN KEY (fk_id_contact) REFERENCES pgmetadata.contact(id) ON DELETE RESTRICT;
+    ADD CONSTRAINT dataset_contact_fk_uid_contact_fkey FOREIGN KEY (fk_uid_contact) REFERENCES pgmetadata.contact(uid) ON DELETE RESTRICT;
 
 
--- dataset_contact dataset_contact_fk_id_dataset_fkey
+-- dataset_contact dataset_contact_fk_uid_dataset_fkey
 ALTER TABLE ONLY pgmetadata.dataset_contact
-    ADD CONSTRAINT dataset_contact_fk_id_dataset_fkey FOREIGN KEY (fk_id_dataset) REFERENCES pgmetadata.dataset(id) ON DELETE CASCADE;
+    ADD CONSTRAINT dataset_contact_fk_uid_dataset_fkey FOREIGN KEY (fk_uid_dataset) REFERENCES pgmetadata.dataset(uid) ON DELETE CASCADE;
 
 
--- link link_fk_id_dataset_fkey
+-- link link_fk_uid_dataset_fkey
 ALTER TABLE ONLY pgmetadata.link
-    ADD CONSTRAINT link_fk_id_dataset_fkey FOREIGN KEY (fk_id_dataset) REFERENCES pgmetadata.dataset(id) ON DELETE CASCADE;
+    ADD CONSTRAINT link_fk_uid_dataset_fkey FOREIGN KEY (fk_uid_dataset) REFERENCES pgmetadata.dataset(uid) ON DELETE CASCADE;
 
 
 --

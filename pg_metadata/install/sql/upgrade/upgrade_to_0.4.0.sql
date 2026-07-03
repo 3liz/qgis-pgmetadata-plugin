@@ -126,8 +126,8 @@ SELECT
     (dict->'contact.contact_role'->(dc.contact_role)->'label'->>locale)::text AS contact_role,
     c.email
 FROM glossary, pgmetadata.dataset_contact dc
-JOIN pgmetadata.dataset d ON d.id = dc.fk_id_dataset
-JOIN pgmetadata.contact c ON dc.fk_id_contact = c.id
+JOIN pgmetadata.dataset d ON d.id = dc.fk_uid_dataset
+JOIN pgmetadata.contact c ON dc.fk_uid_contact = c.id
 WHERE true
 ORDER BY dc.id
 ;
@@ -258,7 +258,7 @@ SELECT
     (dict->'link.mime'->(l.mime)->'label'->>locale)::text AS mime_label,
     l.size
 FROM glossary, pgmetadata.link l
-JOIN pgmetadata.dataset d ON d.id = l.fk_id_dataset
+JOIN pgmetadata.dataset d ON d.id = l.fk_uid_dataset
 WHERE true
 ORDER BY l.id;
 
@@ -523,8 +523,8 @@ name "dcat:dataset",
             FROM pgmetadata.contact AS c
             JOIN pgmetadata.dataset_contact AS dc
                 ON dc.contact_role = 'OW'
-                AND dc.fk_id_dataset = d.id
-                AND dc.fk_id_contact = c.id
+                AND dc.fk_uid_dataset = d.id
+                AND dc.fk_uid_contact = c.id
         ),
 
         -- Publisher
@@ -552,8 +552,8 @@ name "dcat:dataset",
             FROM pgmetadata.contact AS c
             JOIN pgmetadata.dataset_contact AS dc
                 ON dc.contact_role = 'DI'
-                AND dc.fk_id_dataset = d.id
-                AND dc.fk_id_contact = c.id
+                AND dc.fk_uid_dataset = d.id
+                AND dc.fk_uid_contact = c.id
         )
         ,
 
@@ -581,7 +581,7 @@ name "dcat:dataset",
 
             )
             FROM pgmetadata.link AS l
-            WHERE l.fk_id_dataset = d.id
+            WHERE l.fk_uid_dataset = d.id
         ),
 
         -- keywords
@@ -700,8 +700,8 @@ CREATE VIEW pgmetadata.v_contact AS
     c.email
    FROM glossary,
     ((pgmetadata.dataset_contact dc
-     JOIN pgmetadata.dataset d ON ((d.id = dc.fk_id_dataset)))
-     JOIN pgmetadata.contact c ON ((dc.fk_id_contact = c.id)))
+     JOIN pgmetadata.dataset d ON ((d.id = dc.fk_uid_dataset)))
+     JOIN pgmetadata.contact c ON ((dc.fk_uid_contact = c.id)))
   WHERE true
   ORDER BY dc.id;
 

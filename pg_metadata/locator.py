@@ -138,12 +138,12 @@ class LocatorFilter(QgsLocatorFilter):
                 uri.setWkbType(geom_types[0].wkbType)
             # TODO, we should try table.crsList() and uri.setSrid()
 
-            layer = QgsVectorLayer(uri.uri(), result.userData['name'], 'postgres')
+            layer = QgsVectorLayer(uri.uri(False), result.userData['name'], 'postgres')
             # Maybe there is a default style, you should load it
             layer.loadDefaultStyle()
 
         else:
-            layer = QgsRasterLayer(uri.uri(), result.userData['name'], 'postgresraster')
+            layer = QgsRasterLayer(uri.uri(False), result.userData['name'], 'postgresraster')
             # NOTE: raster styles cannot be stored in database yet
 
         QgsProject.instance().addMapLayer(layer)
